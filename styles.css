@@ -1,0 +1,42 @@
+body {
+  background: navy;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 800px;
+  position: relative;
+  font-family: Arial, sans-serif;
+  color: white;
+}
+.container {
+  display: flex;
+  gap: 10px;
+}
+.coluna {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.linha {
+  display: flex;
+  gap: 10px;
+}
+.box {
+  width: 190px;
+  height: 140px;
+  border-radius: 3px;
+}
+.alto {
+  height: 440px;
+}
+.maior {
+  width: 390px; 
+}
+.menor {
+  height: 290px;
+}
+.verde    { background: rgb(1, 214, 1); }
+.verde1 {background: red;}
+.vermelho { background: red; }
+.amarelo  { background: rgb(230, 230, 2); }
+.amarelo2 {background: red;}
